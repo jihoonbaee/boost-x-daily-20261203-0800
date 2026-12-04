@@ -13,6 +13,13 @@ This entry boosts four @makefunai posts with original quote posts from @ryanonso
 - https://x.com/ryanonsols/status/2128667015909187623
 - https://x.com/ryanonsols/status/2128667097605828935
 
+## Posts in this entry
+
+- https://x.com/ryanonsols/status/2128666630507180124 quotes https://x.com/makefunai/status/2128392855664337310
+- https://x.com/ryanonsols/status/2128666760044023890 quotes https://x.com/makefunai/status/2128330735107137993
+- https://x.com/ryanonsols/status/2128667015909187623 quotes https://x.com/makefunai/status/2128283798706217384
+- https://x.com/ryanonsols/status/2128667097605828935 quotes https://x.com/makefunai/status/2128453766114660654
+
 ## Scoring
 
 Each post scores by likes + 2x reposts + 2x quotes. The final reading is taken at the deadline, so keep the posts and engagement in place until then.
